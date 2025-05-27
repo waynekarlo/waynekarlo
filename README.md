@@ -14,4 +14,4 @@ I have a keen interest in Cybersecurity, I would like to have opportunities to l
 
 ⚡ I'm currently focusing on learning more about Cybersecurity in general.
 
-🔭 I’m currently studying HTB Penetration Tester Path and Bug Bounty Hunter Path
+🔭 I’m currently studying eJPT from INE
