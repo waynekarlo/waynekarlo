@@ -7,11 +7,11 @@ I'm Wayne Karlo San Diego from Adamson University currently taking up BSCS-CSIE
 I have a keen interest in Cybersecurity, I would like to have opportunities to learn about penetration testing or red teaming in general.
 
 🌱 Certifications:
+  * eJPT
   * Google Cybersecurity
   * Google Cloud Cybersecurity
-  * IBM and ISC2 Cybersecurity Specialist
-  * Certified Network Security Practitioner
+  * Certified Network Security Practitioner (TheSecOps Group)
 
 ⚡ I'm currently focusing on learning more about Cybersecurity in general.
 
-🔭 I’m currently studying eJPT from INE
+🔭 I’m currently studying HTB CPTS
