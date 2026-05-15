@@ -14,7 +14,7 @@ Core interests in offensive security and reverse engineering, currently working 
 
 | Area | Proficient | Learning |
 |:---|:---|:---|
-| Languages | ![C](https://img.shields.io/badge/C-%235C748E?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-%23512BD4?style=flat&logo=dotnet&logoColor=white) | ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| Languages | ![C#](https://img.shields.io/badge/C%23-%23512BD4?style=flat&logo=dotnet&logoColor=white) | ![C](https://img.shields.io/badge/C-%235C748E?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C?style=flat&logo=c%2B%2B&logoColor=white) |
 | Operating Systems | ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-%23557C94?style=flat&logo=kalilinux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420?style=flat&logo=ubuntu&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-%2351A2DA?style=flat&logo=fedora&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-%231793D1?style=flat&logo=archlinux&logoColor=white) | |
 | DevOps & Tools | ![Git](https://img.shields.io/badge/Git-%23F05032?style=flat&logo=git&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colaboratory-%23F9AB00?style=flat&logo=googlecolab&logoColor=white) | |
 | Security & Pentesting | ![Metasploit](https://img.shields.io/badge/Metasploit-%23156BC1?style=flat&logo=metasploit&logoColor=white) | ![Wireshark](https://img.shields.io/badge/Wireshark-%231679A7?style=flat&logo=wireshark&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-%23FF6633?style=flat&logo=burpsuite&logoColor=white) |
