@@ -48,9 +48,19 @@ Focused on offensive security and building practical security tools.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kali,ubuntu,fedora,arch,git,linux&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kali,ubuntu,fedora,arch,git,linux&theme=light">
-    <img alt="Proficient: Kali Linux, Ubuntu, Fedora, Arch Linux, Git, Linux" src="https://skillicons.dev/icons?i=kali,ubuntu,fedora,arch,git,linux&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kali,ubuntu,arch,git,linux&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kali,ubuntu,arch,git,linux&theme=light">
+    <img alt="Proficient: Kali Linux, Ubuntu, Arch Linux, Git, Linux" src="https://skillicons.dev/icons?i=kali,ubuntu,arch,git,linux&theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fedora-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/fedora-light.svg">
+    <img alt="Fedora" src="assets/fedora-dark.svg" width="48" height="48">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/googlecolab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/googlecolab-light.svg">
+    <img alt="Google Colab" src="assets/googlecolab-dark.svg" width="48" height="48">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metasploit-dark.svg">
