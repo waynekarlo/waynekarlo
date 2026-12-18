@@ -53,11 +53,6 @@ Focused on offensive security and building practical security tools.
     <img alt="Proficient: Linux, Git" src="https://skillicons.dev/icons?i=linux,git&theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/googlecolab-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/googlecolab-light.svg">
-    <img alt="Google Colab" src="assets/googlecolab-dark.svg" width="48" height="48">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metasploit-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/metasploit-light.svg">
     <img alt="Metasploit" src="assets/metasploit-dark.svg" width="48" height="48">
