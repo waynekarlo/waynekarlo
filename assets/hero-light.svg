@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Wayne Karlo — Offensive Security and Security Tooling">
+  <rect width="1200" height="250" rx="16" fill="#FBF9F5"/>
+  <rect x="1" y="1" width="1198" height="248" rx="15" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Left: Identity -->
+  <rect x="52" y="42" width="176" height="28" rx="6" fill="#FEF3C7"/>
+  <circle cx="70" cy="56" r="4.5" fill="#D97706"/>
+  <text x="84" y="61" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.6">OFFENSIVE SECURITY</text>
+
+  <text x="52" y="130" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2">Wayne Karlo</text>
+  <text x="54" y="170" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="400">CS &amp; Information Engineering · Adamson University &amp; MUST</text>
+  <text x="54" y="204" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">Philippines / Taiwan  ·  Building Fairwarn &amp; SnagScript</text>
+
+  <!-- Right: Minimal terminal card -->
+  <rect x="780" y="42" width="368" height="166" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <circle cx="804" cy="64" r="5" fill="#CBD5E1"/>
+  <circle cx="822" cy="64" r="5" fill="#CBD5E1"/>
+  <circle cx="840" cy="64" r="5" fill="#D97706"/>
+  <line x1="781" y1="82" x2="1147" y2="82" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="802" y="112" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">$ <tspan fill="#0F172A">whoami</tspan></text>
+  <text x="802" y="138" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">waynekarlo</text>
+  <text x="802" y="168" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">$ <tspan fill="#0F172A">focus</tspan></text>
+  <text x="802" y="192" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">pentesting · passive sec tools</text>
+</svg>
