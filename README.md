@@ -1,21 +1,83 @@
-# Hi, I'm waynekarlo
+<div align="center">
 
-3rd-year Dual Degree student in Computer Science & Information Engineering (CSIE) at Adamson University & Minghsin University of Science and Technology · Philippines / Taiwan
+# Wayne Karlo
 
-Core interests in offensive security and reverse engineering, currently working towards a cybersecurity role.
+CS & Information Engineering dual-degree student (Adamson University · Minghsin University of Science and Technology, Philippines / Taiwan).  
+Focused on offensive security and building practical security tools.
 
-### Certifications
+<p>
+  <a href="https://github.com/Fairwarn"><img alt="Fairwarn" src="https://img.shields.io/badge/Fairwarn-0f172a?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://snagscript.com/"><img alt="SnagScript" src="https://img.shields.io/badge/SnagScript-0f172a?style=flat-square&logo=safari&logoColor=white"></a>
+  <a href="mailto:contact@waynekarlo.dev"><img alt="Email" src="https://img.shields.io/badge/contact@waynekarlo.dev-0f172a?style=flat-square&logo=maildotru&logoColor=white"></a>
+</p>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br>
+      <a href="https://github.com/Fairwarn/fairwarn">
+        <img src="assets/fairwarn-icon.png" alt="Fairwarn logo" width="96" height="96">
+      </a>
+      <h3><a href="https://github.com/Fairwarn/fairwarn">Fairwarn</a></h3>
+      <p>Solo AGPL Python CLI for strictly passive website security reports — DNS, TLS, headers, cookies, SRI, forms, and CMS checks with zero-JS HTML, PDF, and JSON output.</p>
+      <p>
+        <a href="https://github.com/Fairwarn/fairwarn"><img alt="Fairwarn GitHub" src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=white"></a>
+        <a href="https://pypi.org/project/fairwarn/"><img alt="Fairwarn PyPI" src="https://img.shields.io/pypi/v/fairwarn?style=flat-square&color=f59e0b&label=PyPI"></a>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br>
+      <a href="https://snagscript.com/">
+        <img src="assets/snagscript-icon.svg" alt="SnagScript logo" width="96" height="96">
+      </a>
+      <h3><a href="https://snagscript.com/">SnagScript</a></h3>
+      <p>Small team of developers building web tools and practical software.</p>
+      <p>
+        <a href="https://snagscript.com/"><img alt="SnagScript Website" src="https://img.shields.io/badge/snagscript.com-0f172a?style=flat-square&logo=safari&logoColor=white"></a>
+        <a href="https://github.com/SnagScript"><img alt="SnagScript GitHub" src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=white"></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## Systems & Security Tooling
+
+### Proficient
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,git&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,git&theme=light">
+    <img alt="Proficient: Linux, Git" src="https://skillicons.dev/icons?i=linux,git&theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/metasploit-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/metasploit-light.svg">
+    <img alt="Metasploit" src="assets/metasploit-dark.svg" width="48" height="48">
+  </picture>
+</p>
+
+### Learning
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/burpsuite-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/burpsuite-light.svg">
+    <img alt="Burp Suite" src="assets/burpsuite-dark.svg" width="48" height="48">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wireshark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/wireshark-light.svg">
+    <img alt="Wireshark" src="assets/wireshark-dark.svg" width="48" height="48">
+  </picture>
+</p>
+
+## Certifications
 
 <a href="https://certs.ine.com/1f6b1762-bf0a-46ab-aa21-d1744ced3a2a#acc.s83YvSez">
-  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/158523413" width="150"/>
+  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/158523413" alt="INE Certification Badge" width="150"/>
 </a>
 
-### Technical Skills
-
-| Area | Proficient | Learning |
-|:---|:---|:---|
-| Languages | ![C#](https://img.shields.io/badge/C%23-%23512BD4?style=flat&logo=dotnet&logoColor=white) | ![C](https://img.shields.io/badge/C-%235C748E?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C?style=flat&logo=c%2B%2B&logoColor=white) |
-| Operating Systems | ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-%23557C94?style=flat&logo=kalilinux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420?style=flat&logo=ubuntu&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-%2351A2DA?style=flat&logo=fedora&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-%231793D1?style=flat&logo=archlinux&logoColor=white) | |
-| DevOps & Tools | ![Git](https://img.shields.io/badge/Git-%23F05032?style=flat&logo=git&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colaboratory-%23F9AB00?style=flat&logo=googlecolab&logoColor=white) | |
-| Security & Pentesting | ![Metasploit](https://img.shields.io/badge/Metasploit-%23156BC1?style=flat&logo=metasploit&logoColor=white) | ![Wireshark](https://img.shields.io/badge/Wireshark-%231679A7?style=flat&logo=wireshark&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-%23FF6633?style=flat&logo=burpsuite&logoColor=white) |
-| Reverse Engineering | | ![Ghidra](https://img.shields.io/badge/Ghidra-%23E73F25?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPgogIDxwYXRoIGQ9Ik0xMiAwQzUuMzcyIDAgMCA1LjM3MiAwIDEyYzAgNi42MjcgNS4zNzIgMTIgMTIgMTJzMTItNS4zNzMgMTItMTJDMjQgNS4zNzIgMTguNjI4IDAgMTIgMHptNC4yNzMgNy45MzVjLjEyMiAwIC4yNDMuMDEuMzYyLjAyOGwtMi41NDUgMi41NDVhMi40MiAyLjQyIDAgMDAwIDMuNDIzbC4yMzIuMjMyLTEuNTk0IDEuNTkzLS4yMzItLjIzMWEyLjQyMSAyLjQyMSAwIDAwLTMuNDIzIDBMNy40OCAxMy45MWE0Ljg1OSA0Ljg1OSAwIDAwNi43OTMtNi4wMDMgNC44IDQuOCAwIDAxMi0uMDI4ek03LjE2IDguMjY3bDIuMDg0IDIuMDg0YTIuNDIxIDIuNDIxIDAgMDAwIDMuNDIzbC0uMjMyLjIzMi0yLjU0NSAyLjU0NEE0Ljg1OCA0Ljg1OCAwIDAxNy4xNiA4LjI2N3ptNC44NC0uMjkzYTQuODU4IDQuODU4IDAgMDE0LjU0NyA2LjYybC0xLjU5NC0xLjU5NGEyLjQyMSAyLjQyMSAwIDAwMC0zLjQyM2wtLjIzMi0uMjMyIDIuNTQ1LTIuNTQ1YTQuODEgNC44MSAwIDAwLS4zNjItLjAyOCA0Ljg1OCA0Ljg1OCAwIDAwLTQuOTA0IDEuMjAyeiIvPgo8L3N2Zz4K&logoColor=white) ![Assembly](https://img.shields.io/badge/Assembly-%23888780?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPgogIDxwYXRoIGQ9Ik05IDJ2Mkg3YTIgMiAwIDAwLTIgMnYySDN2MmgydjJIM3YyaDJ2MmEyIDIgMCAwMDIgMmgydjJoMnYtMmgydjJoMnYtMmgyYTIgMiAwIDAwMi0ydi0yaDJ2LTJoLTJ2LTJoMlY5aC0yVjdhMiAyIDAgMDAtMi0yaC0yVjNoLTJ2MmgtMlYzSDl6bS0yIDRoMTB2MTBIN1Y2em0yIDJ2Nmg2VjhIOXoiLz4KPC9zdmc+Cg==&logoColor=white) |
+</div>
