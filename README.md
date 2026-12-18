@@ -1,6 +1,9 @@
+<div align="center">
+
 # Wayne Karlo
 
-CS & Information Engineering dual-degree student (Adamson University · Minghsin University of Science and Technology, Philippines / Taiwan). Focused on offensive security and building practical security tools.
+CS & Information Engineering dual-degree student (Adamson University · Minghsin University of Science and Technology, Philippines / Taiwan).  
+Focused on offensive security and building practical security tools.
 
 <p>
   <a href="https://github.com/Fairwarn"><img alt="Fairwarn" src="https://img.shields.io/badge/Fairwarn-0f172a?style=flat-square&logo=github&logoColor=white"></a>
@@ -12,25 +15,29 @@ CS & Information Engineering dual-degree student (Adamson University · Minghsin
 
 <table>
   <tr>
-    <td width="56" align="center">
+    <td width="50%" align="center" valign="top">
+      <br>
       <a href="https://github.com/Fairwarn/fairwarn">
-        <img src="assets/fairwarn-icon.png" alt="Fairwarn logo" width="40" height="40">
+        <img src="assets/fairwarn-icon.png" alt="Fairwarn logo" width="96" height="96">
       </a>
+      <h3><a href="https://github.com/Fairwarn/fairwarn">Fairwarn</a></h3>
+      <p>Solo AGPL Python CLI for strictly passive website security reports — DNS, TLS, headers, cookies, SRI, forms, and CMS checks with zero-JS HTML, PDF, and JSON output.</p>
+      <p>
+        <a href="https://github.com/Fairwarn/fairwarn"><img alt="Fairwarn GitHub" src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=white"></a>
+        <a href="https://pypi.org/project/fairwarn/"><img alt="Fairwarn PyPI" src="https://img.shields.io/pypi/v/fairwarn?style=flat-square&color=f59e0b&label=PyPI"></a>
+      </p>
     </td>
-    <td>
-      <a href="https://github.com/Fairwarn/fairwarn"><strong>Fairwarn</strong></a> · <a href="https://pypi.org/project/fairwarn/">PyPI</a><br>
-      Solo AGPL Python CLI for strictly passive website security reports. Checks DNS, TLS, headers, cookies, SRI, forms, and CMS versions and outputs zero-JS HTML, PDF, and JSON reports with before/after diffs and batch scanning.
-    </td>
-  </tr>
-  <tr>
-    <td width="56" align="center">
+    <td width="50%" align="center" valign="top">
+      <br>
       <a href="https://snagscript.com/">
-        <img src="assets/snagscript-icon.svg" alt="SnagScript logo" width="40" height="40">
+        <img src="assets/snagscript-icon.svg" alt="SnagScript logo" width="96" height="96">
       </a>
-    </td>
-    <td>
-      <a href="https://snagscript.com/"><strong>SnagScript</strong></a> · <a href="https://github.com/SnagScript">GitHub</a><br>
-      Small dev team building web tools and software.
+      <h3><a href="https://snagscript.com/">SnagScript</a></h3>
+      <p>Small team of developers building web tools and practical software.</p>
+      <p>
+        <a href="https://snagscript.com/"><img alt="SnagScript Website" src="https://img.shields.io/badge/snagscript.com-0f172a?style=flat-square&logo=safari&logoColor=white"></a>
+        <a href="https://github.com/SnagScript"><img alt="SnagScript GitHub" src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=white"></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -72,3 +79,5 @@ CS & Information Engineering dual-degree student (Adamson University · Minghsin
 <a href="https://certs.ine.com/1f6b1762-bf0a-46ab-aa21-d1744ced3a2a#acc.s83YvSez">
   <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/158523413" alt="INE Certification Badge" width="150"/>
 </a>
+
+</div>
