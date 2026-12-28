@@ -18,8 +18,16 @@ Focused on offensive security and building practical security tools.
   <tr>
     <td width="50%" align="center" valign="top">
       <br>
-      <a href="https://github.com/Fairwarn">
-        <img src="assets/fairwarn-icon.png" alt="Fairwarn logo" width="96" height="96">
+      <a href="https://github.com/Fairwarn/fairtail">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/fairtail-icon-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/fairtail-icon-light.svg">
+          <img src="assets/fairtail-icon-light.svg" alt="Fairtail logo" width="76" height="76">
+        </picture>
+      </a>
+      &nbsp;
+      <a href="https://github.com/Fairwarn/fairwarn">
+        <img src="assets/fairwarn-icon.png" alt="Fairwarn logo" width="76" height="76">
       </a>
       <h3><a href="https://github.com/Fairwarn">Fairwarn</a></h3>
       <p>Small, deterministic, open-source security tools. Flagship: <a href="https://github.com/Fairwarn/fairtail"><strong>Fairtail</strong></a> (MIT Go CLI for zero-public-port, Tailscale-only VPS hardening with 75-second rollback), alongside <a href="https://github.com/Fairwarn/fairwarn"><strong>Fairwarn</strong></a> (AGPL Python CLI for passive website security reports).</p>
