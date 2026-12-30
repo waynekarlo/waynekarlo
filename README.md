@@ -18,28 +18,19 @@ Focused on offensive security and building practical security tools.
   <tr>
     <td width="50%" align="center" valign="top">
       <br>
-      <a href="https://github.com/Fairwarn/fairtail">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/fairtail-icon-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/fairtail-icon-light.svg">
-          <img src="assets/fairtail-icon-light.svg" alt="Fairtail logo" width="76" height="76">
-        </picture>
-      </a>
-      &nbsp;
-      <a href="https://github.com/Fairwarn/fairwarn">
-        <img src="assets/fairwarn-icon.png" alt="Fairwarn logo" width="76" height="76">
-      </a>
-      <h3><a href="https://github.com/Fairwarn">Fairwarn</a></h3>
-      <p>Small, deterministic, open-source security tools. Flagship: <a href="https://github.com/Fairwarn/fairtail"><strong>Fairtail</strong></a> (MIT Go CLI for zero-public-port, Tailscale-only VPS hardening with 75-second rollback), alongside <a href="https://github.com/Fairwarn/fairwarn"><strong>Fairwarn</strong></a> (AGPL Python CLI for passive website security reports).</p>
+      <a href="https://github.com/Fairwarn/fairtail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fairtail-icon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/fairtail-icon-light.svg"><img src="assets/fairtail-icon-light.svg" alt="Fairtail logo" width="64" height="64"></picture></a>&nbsp;<a href="https://github.com/Fairwarn/fairwarn"><img src="assets/fairwarn-icon-tile.svg" alt="Fairwarn logo" width="64" height="64"></a>
+      <h3><a href="https://fairwarn.org">Fairwarn suite</a></h3>
+      <p>Small, deterministic, open-source security tools: <strong>Fairtail</strong> for Tailscale-only VPS hardening and <strong>Fairwarn</strong> for passive website security reports.</p>
       <p>
-        <a href="https://github.com/Fairwarn/fairtail"><img alt="Fairtail" src="https://img.shields.io/badge/Fairtail-v0.1.0-f59e0b?style=flat-square&logo=github&logoColor=white"></a>
+        <a href="https://github.com/Fairwarn/fairtail"><img alt="Fairtail" src="https://img.shields.io/badge/Fairtail-v0.2.1-f59e0b?style=flat-square&logo=github&logoColor=white"></a>
+        <a href="https://fairwarn.org/fairtail/"><img alt="Docs" src="https://img.shields.io/badge/Docs-0f172a?style=flat-square&logo=readthedocs&logoColor=white"></a>
         <a href="https://github.com/Fairwarn/fairwarn"><img alt="Fairwarn" src="https://img.shields.io/badge/Fairwarn-v0.4.0-0f172a?style=flat-square&logo=github&logoColor=white"></a>
       </p>
     </td>
     <td width="50%" align="center" valign="top">
       <br>
       <a href="https://snagscript.com/">
-        <img src="assets/snagscript-icon.svg" alt="SnagScript logo" width="96" height="96">
+        <img src="assets/snagscript-icon.svg" alt="SnagScript logo" width="64" height="64">
       </a>
       <h3><a href="https://snagscript.com/">SnagScript</a></h3>
       <p>Small-team web studio building fast, clean websites for small businesses with full client ownership (WIP).</p>
@@ -51,42 +42,36 @@ Focused on offensive security and building practical security tools.
   </tr>
 </table>
 
-## Systems & Security Tooling
+## Contributing
 
-### Proficient
+**Aster Mail**: 15 merged bug-fix PRs across [Aster-Mail (14)](https://github.com/Aster-Privacy/Aster-Mail/pulls?q=is%3Apr+author%3Awaynekarlo+is%3Amerged) and [Aster-Android (1)](https://github.com/Aster-Privacy/Aster-Android/pulls?q=is%3Apr+author%3Awaynekarlo+is%3Amerged).
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,git&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,git&theme=light">
-    <img alt="Proficient: Linux, Git" src="https://skillicons.dev/icons?i=linux,git&theme=dark">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/metasploit-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/metasploit-light.svg">
-    <img alt="Metasploit" src="assets/metasploit-dark.svg" width="48" height="48">
-  </picture>
-</p>
-
-### Learning
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/burpsuite-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/burpsuite-light.svg">
-    <img alt="Burp Suite" src="assets/burpsuite-dark.svg" width="48" height="48">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/wireshark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/wireshark-light.svg">
-    <img alt="Wireshark" src="assets/wireshark-dark.svg" width="48" height="48">
-  </picture>
-</p>
-
-## Certifications
-
-<a href="https://certs.ine.com/1f6b1762-bf0a-46ab-aa21-d1744ced3a2a#acc.s83YvSez">
-  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/158523413" alt="INE Certification Badge" width="150"/>
-</a>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Systems &amp; Security Tooling</h3>
+      <p><strong>Proficient</strong></p>
+      <p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linux-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/linux-light.svg"><img src="assets/icons/linux-light.svg" alt="Linux" width="40" height="40"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/git-light.svg"><img src="assets/icons/git-light.svg" alt="Git" width="40" height="40"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/metasploit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/metasploit-light.svg"><img src="assets/icons/metasploit-light.svg" alt="Metasploit" width="40" height="40"></picture>
+      </p>
+      <p><strong>Learning</strong></p>
+      <p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/burpsuite-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/burpsuite-light.svg"><img src="assets/icons/burpsuite-light.svg" alt="Burp Suite" width="40" height="40"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/wireshark-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icons/wireshark-light.svg"><img src="assets/icons/wireshark-light.svg" alt="Wireshark" width="40" height="40"></picture>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Certifications</h3>
+      <table>
+        <tr>
+          <td align="center"><a href="https://certs.ine.com/1f6b1762-bf0a-46ab-aa21-d1744ced3a2a#acc.s83YvSez"><img src="assets/ejpt-badge.png" alt="INE eJPT" height="84"><br><strong>eJPT</strong></a></td>
+          <td align="center"><a href="https://certs.ine.com/d66b8091-f686-4b5c-8636-16e61fda4d05"><img src="assets/icca-badge.png" alt="INE ICCA" height="84"><br><strong>ICCA</strong></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 </div>
